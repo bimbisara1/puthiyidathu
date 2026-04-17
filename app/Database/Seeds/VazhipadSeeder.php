@@ -1,0 +1,148 @@
+<?php
+
+namespace App\Database\Seeds;
+
+use CodeIgniter\Database\Seeder;
+
+class VazhipadSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $data = [
+            [
+                'name'             => 'Ganapathi Homam',
+                'slug'             => 'ganapathi-homam',
+                'description'      => 'A sacred fire ritual dedicated to Lord Ganapathi for removing obstacles and bringing prosperity.',
+                'price'            => 500.00,
+                'timing'           => '6:00 AM - 8:00 AM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 1,
+            ],
+            [
+                'name'             => 'Archana',
+                'slug'             => 'archana',
+                'description'      => 'Devotional offering of flowers and prayers to the deity with chanting of names.',
+                'price'            => 100.00,
+                'timing'           => '6:00 AM - 8:00 PM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 2,
+            ],
+            [
+                'name'             => 'Abhishekam',
+                'slug'             => 'abhishekam',
+                'description'      => 'Sacred bathing of the deity with milk, honey, coconut water, and other holy substances.',
+                'price'            => 300.00,
+                'timing'           => '6:00 AM - 12:00 PM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 3,
+            ],
+            [
+                'name'             => 'Sahasranamam',
+                'slug'             => 'sahasranamam',
+                'description'      => 'Recitation of the thousand names of the deity for blessings and spiritual merit.',
+                'price'            => 500.00,
+                'timing'           => '8:00 AM - 10:00 AM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 4,
+            ],
+            [
+                'name'             => 'Pushpanjali',
+                'slug'             => 'pushpanjali',
+                'description'      => 'Offering of flowers to the deity with devotional prayers and mantras.',
+                'price'            => 150.00,
+                'timing'           => '6:00 AM - 8:00 PM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 5,
+            ],
+            [
+                'name'             => 'Deeparadhana',
+                'slug'             => 'deeparadhana',
+                'description'      => 'Evening lamp worship ceremony performed with oil lamps and devotional hymns.',
+                'price'            => 200.00,
+                'timing'           => '6:00 PM - 8:00 PM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 6,
+            ],
+            [
+                'name'             => 'Udayasthamana Pooja',
+                'slug'             => 'udayasthamana-pooja',
+                'description'      => 'Full-day pooja from sunrise to sunset, a comprehensive worship ritual for special blessings.',
+                'price'            => 2000.00,
+                'timing'           => '6:00 AM - 6:00 PM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 7,
+            ],
+            [
+                'name'             => 'Kalabhabhishekam',
+                'slug'             => 'kalabhabhishekam',
+                'description'      => 'Special abhishekam performed with turmeric paste for health and prosperity.',
+                'price'            => 1000.00,
+                'timing'           => '8:00 AM - 10:00 AM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 8,
+            ],
+            [
+                'name'             => 'Navagraha Pooja',
+                'slug'             => 'navagraha-pooja',
+                'description'      => 'Worship of the nine planetary deities to mitigate malefic effects and enhance positive influences.',
+                'price'            => 750.00,
+                'timing'           => '9:00 AM - 11:00 AM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 9,
+            ],
+            [
+                'name'             => 'Lakshmi Pooja',
+                'slug'             => 'lakshmi-pooja',
+                'description'      => 'Worship of Goddess Lakshmi for wealth, prosperity, and abundance.',
+                'price'            => 400.00,
+                'timing'           => '6:00 AM - 8:00 AM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 10,
+            ],
+            [
+                'name'             => 'Satyanarayana Pooja',
+                'slug'             => 'satyanarayana-pooja',
+                'description'      => 'Worship of Lord Vishnu in the form of Satyanarayana for fulfillment of wishes and vows.',
+                'price'            => 600.00,
+                'timing'           => '10:00 AM - 12:00 PM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 11,
+            ],
+            [
+                'name'             => 'Mrityunjaya Homam',
+                'slug'             => 'mrityunjaya-homam',
+                'description'      => 'Sacred fire ritual dedicated to Lord Shiva for health, longevity, and protection from untimely death.',
+                'price'            => 1500.00,
+                'timing'           => '7:00 AM - 9:00 AM',
+                'image'            => null,
+                'is_available'     => 1,
+                'max_slots_per_day' => 10,
+                'sort_order'       => 12,
+            ],
+        ];
+
+        $this->db->table('vazhipads')->insertBatch($data);
+    }
+}
